@@ -1,0 +1,17 @@
+# FastMCP + LangGraph Webinar Demo — Python dependencies
+# Install everything with:  pip install -r requirements.txt
+# Python 3.10+ required
+
+# ── Core MCP & agent stack ────────────────────────────────────────────────────
+fastmcp>=0.1.0                 # MCP server framework — @mcp.tool() decorator
+langchain-mcp-adapters>=0.1.0  # bridges FastMCP tools into LangChain/LangGraph
+langgraph>=0.2.0               # agent loop (create_react_agent)
+langchain-openai>=0.1.0        # OpenAI LLM wrapper for LangChain
+langchain-core>=0.2.0          # shared LangChain base types
+
+# ── HTTP & web tools ──────────────────────────────────────────────────────────
+httpx>=0.27.0                  # used by fetch_url tool
+tavily-python>=0.3.0           # used by web_search tool (free tier: 1000/month)
+
+# ── Utilities ─────────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0           # reads .env file automatically on startup
